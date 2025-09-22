@@ -1,0 +1,14 @@
+G:\Homework6\Homework6\obj\Debug\net8.0\Homework6.GeneratedMSBuildEditorConfig.editorconfig
+G:\Homework6\Homework6\obj\Debug\net8.0\Homework6.AssemblyInfoInputs.cache
+G:\Homework6\Homework6\obj\Debug\net8.0\Homework6.AssemblyInfo.cs
+G:\Homework6\Homework6\obj\Debug\net8.0\Homework6.csproj.CoreCompileInputs.cache
+G:\Homework6\Homework6\bin\Debug\net8.0\Homework6.exe
+G:\Homework6\Homework6\bin\Debug\net8.0\Homework6.deps.json
+G:\Homework6\Homework6\bin\Debug\net8.0\Homework6.runtimeconfig.json
+G:\Homework6\Homework6\bin\Debug\net8.0\Homework6.dll
+G:\Homework6\Homework6\bin\Debug\net8.0\Homework6.pdb
+G:\Homework6\Homework6\obj\Debug\net8.0\Homework6.dll
+G:\Homework6\Homework6\obj\Debug\net8.0\refint\Homework6.dll
+G:\Homework6\Homework6\obj\Debug\net8.0\Homework6.pdb
+G:\Homework6\Homework6\obj\Debug\net8.0\Homework6.genruntimeconfig.cache
+G:\Homework6\Homework6\obj\Debug\net8.0\ref\Homework6.dll
